@@ -8,4 +8,4 @@
   
 ⠀⠀<img src="https://i.pinimg.com/1200x/3b/48/ba/3b48ba12585fc9cebd3f9e1ef5f9c624.jpg" alt="Svsss" width="600" align="center">
 
-                      <small>Credits to the artist of the picture , , 🥒
+ <small>Credits to the artist of the picture , , 🥒
