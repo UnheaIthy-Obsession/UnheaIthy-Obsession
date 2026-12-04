@@ -1,1 +1,1 @@
-![hippo](https://media3.giphy.com/media/aUovxH8Vf9qDu/giphy.gif)
+![hippo](https://s5.ezgif.com/tmp/ezgif-5b8ddaa1610ce310.gif)
