@@ -1,2 +1,2 @@
-![hippo](https://s5.ezgif.com/tmp/ezgif-5b8ddaa1610ce310.gif)
+![hippo](https://i.postimg.cc/vH8D2cPz/ezgif-com-gif-maker.gif)
 Art used in graphic by [@zunimz](https://x.com/zunimz) 
